@@ -789,7 +789,7 @@ circularRhythm: [
 
 
    
-               { title: 'Baile funk 1 + cut 10',"description":"Là ok on joue 10 coups c'est carré (en \"triolets\", pour les intimes)",
+               { title: 'Baile funk 1 + cut 10',"description":"Là ok on joue 10 coups (en \"triolets\", pour les intimes)",
 
    src: '/music/baile-funk-1-avec-10.musicxml', images: ['/images/10.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
