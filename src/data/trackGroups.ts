@@ -836,7 +836,7 @@ images: ['/images/13.jpeg'], kickVelocityScale: 3, sideStickVelocityScale: 0.5, 
     id: 'cumbia',
     title: 'Cumbia',
     tracks: [
-            { title: 'Cumbia', src: '/music/cumbia.musicxml', images: [], kickVelocityScale: 3,  sideStickVelocityScale: 0.5,sheetScale: 0.6, loop: true },
+            { title: 'Cumbia', src: '/music/cumbia.musicxml', images: [], kickVelocityScale: 3,  sideStickVelocityScale: 0.3,sheetScale: 0.6, loop: true },
     ],
   },
 
@@ -865,7 +865,7 @@ images: ['/images/13.jpeg'], kickVelocityScale: 3, sideStickVelocityScale: 0.5, 
     id: 'zuk',
     title: 'Zuk',
     tracks: [
-            { title: 'Zuk', description: "Pour les surdos c'est le même rythme que [Samba Reggae](/back-to-batuk/samba-reggae)! ", src: '/music/zuk.musicxml', images: [], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+            { title: 'Zuk', description: "Pour les surdos c'est le même rythme que [Samba Reggae](/back-to-batuk/samba-reggae)", src: '/music/zuk.musicxml', images: [], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
             
 
 
