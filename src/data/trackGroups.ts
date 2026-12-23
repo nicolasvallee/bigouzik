@@ -795,7 +795,7 @@ circularRhythm: [
 
 
    
-               { title: 'Baile funk 1 + cut 9 spider',"description":"C'est cut 9 + cut 10 enfait je crois",
+               { title: 'Baile funk 1 + cut 9 spider',"description":"C'est juste cut 9 suivi de cut 10 enfait (je crois)",
 
    src: '/music/baile-funk-1-avec-9-spider.musicxml', images: ['/images/spiderA.png', '/images/spiderB.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
