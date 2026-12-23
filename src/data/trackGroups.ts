@@ -619,9 +619,9 @@ sheetScale: 0.6, loop: true },
           surdo2: [{ measure: 3, beat: 3 }],
   kickVelocityScale: 1.5, sheetScale: 0.6, loop: true },
 
-      { title: 'Cowboys au loin !',"description": "Au début on joue ça", src: '/music/cowboys-loin.musicxml',  images: [],
+      { title: 'Cowboys au loin !',"description": "Au début on joue ça.", src: '/music/cowboys-loin.musicxml',  images: [],
    kickVelocityScale: 1, sheetScale: 0.6, loop: true },
-    { title: 'Cowboys à l\'approche !', "description": "Puis après on joue ça quand les cowboys sont là (les surdos c'est la même chose qu'avant, sauf peut-être les accents", src: '/music/cowboys-proche.musicxml',  images: [],
+    { title: 'Cowboys à l\'approche !', "description": "Puis après on joue ça quand les cowboys sont là (les surdos c'est la même chose qu'avant, sauf peut-être les accents).", src: '/music/cowboys-proche.musicxml',  images: [],
    kickVelocityScale: 1, sheetScale: 0.6,  sideStickVelocityScale: 0.6, loop: true },
            { title: 'Anges (en cours)', src: '', images: ['images/anges.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
@@ -783,19 +783,19 @@ circularRhythm: [
 ],
    images: ['images/bailey-funk.jpeg',  '/images/1.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
    
-   { title: 'Baile funk 1 + cut 9', "description" : "Ça s'appelle 9 mais on joue 8 coups mais t'inquiète",
+   { title: 'Baile funk 1 + cut 9', "description" : "Ça s'appelle 9 mais on joue 8 coups mais t'inquiète.",
 
    src: '/music/baile-funk-1-avec-9.musicxml', images: ['/images/9.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
 
    
-               { title: 'Baile funk 1 + cut 10',"description":"Là ok on joue 10 coups (en \"triolets\", pour les intimes)",
+               { title: 'Baile funk 1 + cut 10',"description":"Là ok on joue 10 coups (en \"triolets\", pour les intimes).",
 
    src: '/music/baile-funk-1-avec-10.musicxml', images: ['/images/10.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
 
    
-               { title: 'Baile funk 1 + cut 9 spider',"description":"C'est juste cut 9 suivi de cut 10 enfait (je crois)",
+               { title: 'Baile funk 1 + cut 9 spider',"description":"C'est juste cut 9 suivi de cut 10 enfait (je crois).",
 
    src: '/music/baile-funk-1-avec-9-spider.musicxml', images: ['/images/spiderA.png', '/images/spiderB.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
@@ -865,7 +865,7 @@ images: ['/images/13.jpeg'], kickVelocityScale: 3, sideStickVelocityScale: 0.5, 
     id: 'zuk',
     title: 'Zuk',
     tracks: [
-            { title: 'Zuk', description: "Pour les surdos c'est le même rythme que [Samba Reggae](/back-to-batuk/samba-reggae)", src: '/music/zuk.musicxml', images: [], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+            { title: 'Zuk', description: "Pour les surdos c'est le même rythme que [Samba Reggae](/back-to-batuk/samba-reggae).", src: '/music/zuk.musicxml', images: [], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
             
 
 
