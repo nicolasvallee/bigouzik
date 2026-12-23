@@ -618,10 +618,13 @@ sheetScale: 0.6, loop: true },
   surdo1: [{ measure: 3, beat: 2.5 }], surdo3: [{ measure: 3, beat: 2.5 }],
           surdo2: [{ measure: 3, beat: 3 }],
   kickVelocityScale: 1.5, sheetScale: 0.6, loop: true },
-        { title: 'Anges (en cours)', src: '', images: ['images/anges.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
 
-      { title: 'Cowboys (en cours)', src: '',  images: [],
-   kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+      { title: 'Cowboys au loin !',"description": "Au début on joue ça", src: '/music/cowboys-loin.musicxml',  images: [],
+   kickVelocityScale: 1, sheetScale: 0.6, loop: true },
+    { title: 'Cowboys à l\'approche !', "description": "Puis après on joue ça quand les cowboys sont là (les surdos c'est la même chose qu'avant, sauf peut-être les accents", src: '/music/cowboys-proche.musicxml',  images: [],
+   kickVelocityScale: 1, sheetScale: 0.6,  sideStickVelocityScale: 0.6, loop: true },
+           { title: 'Anges (en cours)', src: '', images: ['images/anges.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+
 
     ],
   },
@@ -779,6 +782,24 @@ circularRhythm: [
   { fromMeasure: 3, toMeasure: 4, repeats: 1 },
 ],
    images: ['images/bailey-funk.jpeg',  '/images/1.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+   
+   { title: 'Baile funk 1 + cut 9', "description" : "Ça s'appelle 9 mais on joue 8 coups mais t'inquiète",
+
+   src: '/music/baile-funk-1-avec-9.musicxml', images: ['/images/9.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+
+
+   
+               { title: 'Baile funk 1 + cut 10',"description":"Là ok on joue 10 coups c'est carré (en \"triolets\", pour les intimes)",
+
+   src: '/music/baile-funk-1-avec-10.musicxml', images: ['/images/10.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+
+
+   
+               { title: 'Baile funk 1 + cut 9 spider',"description":"C'est cut 9 + cut 10 enfait je crois",
+
+   src: '/music/baile-funk-1-avec-9-spider.musicxml', images: ['/images/spiderA.png', '/images/spiderB.png'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+
+
             { title: 'Baile funk 1 + cut 13',"description":"Cut « 13 » parce qu’on joue ensemble 13 coups (si on oublie les 4 plus rapides à la fin…).",
                      
 circularRhythm: [
@@ -811,12 +832,40 @@ images: ['/images/13.jpeg'], kickVelocityScale: 3, sideStickVelocityScale: 0.5, 
 
     ],
   },
+{
+    id: 'cumbia',
+    title: 'Cumbia',
+    tracks: [
+            { title: 'Cumbia', src: '/music/cumbia.musicxml', images: [], kickVelocityScale: 3,  sideStickVelocityScale: 0.5,sheetScale: 0.6, loop: true },
+    ],
+  },
 
+  {
+    id: 'rumba',
+    title: 'Rumba',
+    tracks: [
+            { title: 'Rumba', src: '/music/rumba.musicxml', images: [], kickVelocityScale: 3,  sideStickVelocityScale: 0.5,sheetScale: 0.6, loop: true },
+            
+
+
+    ],
+  },
   {
     id: 'samba-reggae',
     title: 'Samba Reggae',
     tracks: [
             { title: 'Samba Reggae', src: '/music/samba-reggae.musicxml', images: ['images/samba-reggae.jpeg'], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
+            
+
+
+    ],
+  },
+
+  {
+    id: 'zuk',
+    title: 'Zuk',
+    tracks: [
+            { title: 'Zuk', description: "Pour les surdos c'est le même rythme que [Samba Reggae](/back-to-batuk/samba-reggae)! ", src: '/music/zuk.musicxml', images: [], kickVelocityScale: 3, sheetScale: 0.6, loop: true },
             
 
 
@@ -850,6 +899,10 @@ images: ['/images/13.jpeg'], kickVelocityScale: 3, sideStickVelocityScale: 0.5, 
           surdo2: [{ measure: 1, beat: 3 }], sheetScale: 0.6, loop: false },
   { title: 'Arrêt 5', src: '/music/arret5.musicxml',  images: ['/images/arret5.png'], kickVelocityScale: 1.5, sideStickVelocityScale: 0.6, sheetScale: 0.6, loop: false },
     { title: 'Arrêt 5 retourné', src: '/music/arret5-retourne.musicxml',  images: ['/images/arret5.png', '/images/retourne.png'], sideStickVelocityScale: 0.6, kickVelocityScale: 1.5, sheetScale: 0.6, loop: false },
+        { title: '9', src: '/music/9.musicxml',  images: ['/images/9.png'], sideStickVelocityScale: 0.6, kickVelocityScale: 1.5, sheetScale: 0.6, loop: false },
+        { title: '10', src: '/music/10.musicxml',  images: ['/images/10.png'], sideStickVelocityScale: 0.6, kickVelocityScale: 1.5, sheetScale: 0.6, loop: false },
+        { title: '9 spider', src: '/music/9-spider.musicxml',  images: ['/images/spiderA.png', '/images/spiderB.png',], sideStickVelocityScale: 0.6, kickVelocityScale: 1.5, sheetScale: 0.6, loop: false },
+
 
       { title: 'Cut 3 normal', src: '/music/cut3-normal.musicxml',  images: ['/images/cut.png','/images/3.png' ], kickVelocityScale: 1, sheetScale: 0.6, loop: false },
       
